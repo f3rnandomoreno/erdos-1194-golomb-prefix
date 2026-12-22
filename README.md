@@ -25,7 +25,7 @@ c++ -O3 -std=c++17 -o pairs pairs.cpp
 ./sweep.sh 1 60 1 > out.txt                   # exact search, about 10–15 minutes; compare the RESULT lines with logs/ (the run in logs/ was stopped during N = 61)
 ```
 
-`pairs.cpp` branches on the least unmeasured difference. The folder [`independent/`](independent/) holds a second exact solver, `gcover3.cpp`, written by another agent with a different branching rule (marks from left to right), a SAT encoding whose unsatisfiability proofs for every length up to 84 were checked with drat-trim, a brute force for lengths up to 56, and their logs. The two solvers agree on every N ≤ 60. See `independent/README.md`.
+`pairs.cpp` branches on the least unmeasured difference. The folder [`independent/`](independent/) holds a second exact solver, `gcover3.cpp`, written by another agent with a different branching rule (marks from left to right), a SAT encoding whose unsatisfiability proofs for every length up to 84 were checked with drat-trim, a brute force for lengths up to 56, and their logs. The two solvers agree on every N ≤ 60. See `independent/README.md`. The folder [`referee/`](referee/) holds the referee's own decider and brute force (all rulers of length ≤ 85), with their logs; its decider confirms the two key cases without any symmetry rule: no ruler of length ≤ 126 measures 1..48, and none of length ≤ 132 measures 1..56.
 
 ## How this was produced
 

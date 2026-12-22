@@ -1,0 +1,3 @@
+UNSAT Q W=132 N=56 nodes=14558588 sym=0 real 67,17 user 67,09 sys 0,06 
+SAT Q W=133 N=60 nodes=5892417 ok marks: 0 26 29 40 42 46 67 74 79 89 97 98 133 real 26,23 user 26,21 sys 0,03 
+SAT Q W=133 N=56 nodes=1767426 ok marks: 0 9 10 17 30 42 45 56 61 79 83 85 133 real 6,97 user 6,96 sys 0,01 

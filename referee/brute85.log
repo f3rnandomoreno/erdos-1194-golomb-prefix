@@ -1,0 +1,133 @@
+len 1 rulers 1 bestprefix 1
+len 2 rulers 1 bestprefix 0
+len 3 rulers 3 bestprefix 3
+len 4 rulers 3 bestprefix 1
+len 5 rulers 5 bestprefix 1
+len 6 rulers 7 bestprefix 6
+len 7 rulers 13 bestprefix 5
+len 8 rulers 15 bestprefix 3
+len 9 rulers 27 bestprefix 3
+len 10 rulers 25 bestprefix 3
+len 11 rulers 45 bestprefix 9
+len 12 rulers 59 bestprefix 7
+len 13 rulers 89 bestprefix 9
+len 14 rulers 103 bestprefix 6
+len 15 rulers 163 bestprefix 6
+len 16 rulers 187 bestprefix 6
+len 17 rulers 281 bestprefix 13
+len 18 rulers 313 bestprefix 12
+len 19 rulers 469 bestprefix 12
+len 20 rulers 533 bestprefix 9
+len 21 rulers 835 bestprefix 12
+len 22 rulers 873 bestprefix 9
+len 23 rulers 1319 bestprefix 10
+len 24 rulers 1551 bestprefix 9
+len 25 rulers 2093 bestprefix 12
+len 26 rulers 2347 bestprefix 15
+len 27 rulers 3477 bestprefix 15
+len 28 rulers 3881 bestprefix 13
+len 29 rulers 5363 bestprefix 13
+len 30 rulers 5871 bestprefix 14
+len 31 rulers 8267 bestprefix 18
+len 32 rulers 9443 bestprefix 13
+len 33 rulers 12887 bestprefix 14
+len 34 rulers 14069 bestprefix 15
+len 35 rulers 19229 bestprefix 21
+len 36 rulers 22113 bestprefix 20
+len 37 rulers 29359 bestprefix 16
+len 38 rulers 32229 bestprefix 18
+len 39 rulers 44127 bestprefix 18
+len 40 rulers 48659 bestprefix 17
+len 41 rulers 64789 bestprefix 19
+len 42 rulers 71167 bestprefix 18
+len 43 rulers 94625 bestprefix 18
+len 44 rulers 105699 bestprefix 17
+len 45 rulers 139119 bestprefix 27
+len 46 rulers 151145 bestprefix 23
+len 47 rulers 199657 bestprefix 20
+len 48 rulers 223813 bestprefix 21
+len 49 rulers 287135 bestprefix 23
+len 50 rulers 312937 bestprefix 21
+len 51 rulers 413855 bestprefix 21
+len 52 rulers 455723 bestprefix 18
+len 53 rulers 584353 bestprefix 21
+len 54 rulers 642149 bestprefix 19
+len 55 rulers 816241 bestprefix 35
+len 56 rulers 912113 bestprefix 21
+len 57 rulers 1165351 bestprefix 28
+len 58 rulers 1261427 bestprefix 21
+len 59 rulers 1614893 bestprefix 23
+len 60 rulers 1785147 bestprefix 22
+len 61 rulers 2244581 bestprefix 26
+len 62 rulers 2445875 bestprefix 28
+len 63 rulers 3127941 bestprefix 27
+len 64 rulers 3421045 bestprefix 24
+len 65 rulers 4257859 bestprefix 25
+len 66 rulers 4659749 bestprefix 27
+len 67 rulers 5857043 bestprefix 25
+len 68 rulers 6450617 bestprefix 24
+len 69 rulers 8057099 bestprefix 29
+len 70 rulers 8674669 bestprefix 22
+len 71 rulers 10894457 bestprefix 26
+len 72 rulers 12009609 bestprefix 27
+len 73 rulers 14769139 bestprefix 37
+len 74 rulers 16034977 bestprefix 25
+len 75 rulers 19990861 bestprefix 27
+len 76 rulers 21845347 bestprefix 27
+len 77 rulers 26804153 bestprefix 25
+len 78 rulers 29138257 bestprefix 29
+len 79 rulers 35936283 bestprefix 25
+len 80 rulers 39240071 bestprefix 29
+len 81 rulers 48417863 bestprefix 25
+len 82 rulers 52030455 bestprefix 27
+len 83 rulers 64020783 bestprefix 29
+len 84 rulers 69971041 bestprefix 27
+len 85 rulers 84815333 bestprefix 47
+L_1 = 1
+L_2 = 3
+L_3 = 3
+L_4 = 6
+L_5 = 6
+L_6 = 6
+L_7 = 11
+L_8 = 11
+L_9 = 11
+L_10 = 17
+L_11 = 17
+L_12 = 17
+L_13 = 17
+L_14 = 26
+L_15 = 26
+L_16 = 31
+L_17 = 31
+L_18 = 31
+L_19 = 35
+L_20 = 35
+L_21 = 35
+L_22 = 45
+L_23 = 45
+L_24 = 45
+L_25 = 45
+L_26 = 45
+L_27 = 45
+L_28 = 55
+L_29 = 55
+L_30 = 55
+L_31 = 55
+L_32 = 55
+L_33 = 55
+L_34 = 55
+L_35 = 55
+L_36 = 73
+L_37 = 73
+L_38 = 85
+L_39 = 85
+L_40 = 85
+L_41 = 85
+L_42 = 85
+L_43 = 85
+L_44 = 85
+L_45 = 85
+L_46 = 85
+L_47 = 85
+L_48 > 85
