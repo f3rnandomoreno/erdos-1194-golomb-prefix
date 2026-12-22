@@ -1,0 +1,146 @@
+SAT   L=1 N=1 nodes=0 time=0.000 cover=1 witness=[0,1]
+RESULT L_1 = 1
+UNSAT L=1 N=2 nodes=0 time=0.000
+UNSAT L=2 N=2 nodes=1 time=0.000
+SAT   L=3 N=2 nodes=2 time=0.000 cover=3 witness=[0,1,3]
+RESULT L_2 = 3
+RESULT L_3 = 3
+UNSAT L=3 N=4 nodes=0 time=0.000
+UNSAT L=4 N=4 nodes=1 time=0.000
+UNSAT L=5 N=4 nodes=1 time=0.000
+SAT   L=6 N=4 nodes=3 time=0.000 cover=6 witness=[0,1,4,6]
+RESULT L_4 = 6
+RESULT L_5 = 6
+RESULT L_6 = 6
+UNSAT L=6 N=7 nodes=0 time=0.000
+UNSAT L=7 N=7 nodes=1 time=0.000
+UNSAT L=8 N=7 nodes=1 time=0.000
+UNSAT L=9 N=7 nodes=1 time=0.000
+UNSAT L=10 N=7 nodes=20 time=0.000
+SAT   L=11 N=7 nodes=14 time=0.000 cover=9 witness=[0,2,7,8,11]
+RESULT L_7 = 11
+RESULT L_8 = 11
+RESULT L_9 = 11
+UNSAT L=11 N=10 nodes=1 time=0.000
+UNSAT L=12 N=10 nodes=1 time=0.000
+UNSAT L=13 N=10 nodes=1 time=0.000
+UNSAT L=14 N=10 nodes=1 time=0.000
+UNSAT L=15 N=10 nodes=93 time=0.000
+UNSAT L=16 N=10 nodes=108 time=0.000
+SAT   L=17 N=10 nodes=12 time=0.000 cover=13 witness=[0,1,4,10,12,17]
+RESULT L_10 = 17
+RESULT L_11 = 17
+RESULT L_12 = 17
+RESULT L_13 = 17
+UNSAT L=17 N=14 nodes=63 time=0.000
+UNSAT L=18 N=14 nodes=60 time=0.000
+UNSAT L=19 N=14 nodes=69 time=0.000
+UNSAT L=20 N=14 nodes=49 time=0.000
+UNSAT L=21 N=14 nodes=359 time=0.000
+UNSAT L=22 N=14 nodes=362 time=0.000
+UNSAT L=23 N=14 nodes=558 time=0.000
+UNSAT L=24 N=14 nodes=618 time=0.000
+UNSAT L=25 N=14 nodes=823 time=0.000
+SAT   L=26 N=14 nodes=95 time=0.000 cover=15 witness=[0,1,7,9,12,22,26]
+RESULT L_14 = 26
+RESULT L_15 = 26
+UNSAT L=26 N=16 nodes=832 time=0.000
+UNSAT L=27 N=16 nodes=1172 time=0.000
+UNSAT L=28 N=16 nodes=1271 time=0.000
+UNSAT L=29 N=16 nodes=1744 time=0.000
+UNSAT L=30 N=16 nodes=2008 time=0.000
+SAT   L=31 N=16 nodes=1197 time=0.000 cover=17 witness=[0,4,6,9,16,17,31]
+RESULT L_16 = 31
+RESULT L_17 = 31
+SAT   L=31 N=18 nodes=1381 time=0.000 cover=18 witness=[0,5,7,13,16,17,31]
+RESULT L_18 = 31
+UNSAT L=31 N=19 nodes=2388 time=0.000
+UNSAT L=32 N=19 nodes=2719 time=0.000
+UNSAT L=33 N=19 nodes=3726 time=0.000
+UNSAT L=34 N=19 nodes=4011 time=0.000
+SAT   L=35 N=19 nodes=2214 time=0.000 cover=21 witness=[0,4,5,17,19,25,28,35]
+RESULT L_19 = 35
+RESULT L_20 = 35
+RESULT L_21 = 35
+UNSAT L=35 N=22 nodes=4587 time=0.000
+UNSAT L=36 N=22 nodes=5272 time=0.000
+UNSAT L=37 N=22 nodes=6939 time=0.000
+UNSAT L=38 N=22 nodes=7321 time=0.000
+UNSAT L=39 N=22 nodes=10203 time=0.000
+UNSAT L=40 N=22 nodes=10536 time=0.000
+UNSAT L=41 N=22 nodes=14387 time=0.000
+UNSAT L=42 N=22 nodes=14917 time=0.000
+UNSAT L=43 N=22 nodes=20542 time=0.001
+UNSAT L=44 N=22 nodes=20519 time=0.001
+SAT   L=45 N=22 nodes=5985 time=0.000 cover=27 witness=[0,2,10,24,25,29,36,42,45]
+RESULT L_22 = 45
+RESULT L_23 = 45
+RESULT L_24 = 45
+RESULT L_25 = 45
+RESULT L_26 = 45
+RESULT L_27 = 45
+UNSAT L=45 N=28 nodes=20947 time=0.001
+UNSAT L=46 N=28 nodes=22418 time=0.001
+UNSAT L=47 N=28 nodes=30316 time=0.001
+UNSAT L=48 N=28 nodes=32691 time=0.001
+UNSAT L=49 N=28 nodes=43739 time=0.001
+UNSAT L=50 N=28 nodes=45294 time=0.001
+UNSAT L=51 N=28 nodes=62690 time=0.001
+UNSAT L=52 N=28 nodes=64525 time=0.001
+UNSAT L=53 N=28 nodes=87648 time=0.002
+UNSAT L=54 N=28 nodes=90723 time=0.002
+SAT   L=55 N=28 nodes=4860 time=0.000 cover=35 witness=[0,1,6,10,23,26,34,41,53,55]
+RESULT L_28 = 55
+RESULT L_29 = 55
+RESULT L_30 = 55
+RESULT L_31 = 55
+RESULT L_32 = 55
+RESULT L_33 = 55
+RESULT L_34 = 55
+RESULT L_35 = 55
+UNSAT L=55 N=36 nodes=74165 time=0.002
+UNSAT L=56 N=36 nodes=84872 time=0.002
+UNSAT L=57 N=36 nodes=111676 time=0.003
+UNSAT L=58 N=36 nodes=118254 time=0.004
+UNSAT L=59 N=36 nodes=155878 time=0.004
+UNSAT L=60 N=36 nodes=169642 time=0.004
+UNSAT L=61 N=36 nodes=217583 time=0.006
+UNSAT L=62 N=36 nodes=230104 time=0.006
+UNSAT L=63 N=36 nodes=301457 time=0.008
+UNSAT L=64 N=36 nodes=317619 time=0.008
+UNSAT L=65 N=36 nodes=405541 time=0.011
+UNSAT L=66 N=36 nodes=421966 time=0.012
+UNSAT L=67 N=36 nodes=545691 time=0.015
+UNSAT L=68 N=36 nodes=569169 time=0.017
+UNSAT L=69 N=36 nodes=735673 time=0.021
+UNSAT L=70 N=36 nodes=741936 time=0.018
+UNSAT L=71 N=36 nodes=973634 time=0.025
+UNSAT L=72 N=36 nodes=1003108 time=0.026
+SAT   L=73 N=36 nodes=1014938 time=0.028 cover=36 witness=[0,13,16,18,30,38,39,45,49,73]
+RESULT L_36 = 73
+SAT   L=73 N=37 nodes=1069922 time=0.031 cover=37 witness=[0,16,17,28,36,42,46,49,51,73]
+RESULT L_37 = 73
+UNSAT L=73 N=38 nodes=1190562 time=0.033
+UNSAT L=74 N=38 nodes=1215916 time=0.034
+UNSAT L=75 N=38 nodes=1590980 time=0.043
+UNSAT L=76 N=38 nodes=1620136 time=0.043
+UNSAT L=77 N=38 nodes=2096694 time=0.057
+UNSAT L=78 N=38 nodes=2194626 time=0.061
+UNSAT L=79 N=38 nodes=2808480 time=0.080
+UNSAT L=80 N=38 nodes=2955976 time=0.075
+UNSAT L=81 N=38 nodes=3770604 time=0.101
+UNSAT L=82 N=38 nodes=3903918 time=0.108
+UNSAT L=83 N=38 nodes=4962132 time=0.137
+UNSAT L=84 N=38 nodes=5236529 time=0.147
+SAT   L=85 N=38 nodes=827425 time=0.023 cover=47 witness=[0,2,6,24,29,40,43,55,68,75,76,85]
+RESULT L_38 = 85
+RESULT L_39 = 85
+RESULT L_40 = 85
+RESULT L_41 = 85
+RESULT L_42 = 85
+RESULT L_43 = 85
+RESULT L_44 = 85
+RESULT L_45 = 85
+RESULT L_46 = 85
+RESULT L_47 = 85
+UNSAT L=85 N=48 nodes=4185269 time=0.128

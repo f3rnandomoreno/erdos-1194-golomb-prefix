@@ -1,0 +1,101 @@
+UNSAT L=35 N=22 vars=666 clauses=9054 time=0.01 stats={'restarts': 63, 'conflicts': 926, 'decisions': 1126, 'propagations': 108726}
+DRAT L=35 N=22 proof_bytes=66324 result=[s VERIFIED] verification time: 0.030 seconds
+UNSAT L=36 N=22 vars=703 clauses=9792 time=0.01 stats={'restarts': 66, 'conflicts': 953, 'decisions': 1243, 'propagations': 117016}
+DRAT L=36 N=22 proof_bytes=54169 result=[s VERIFIED] verification time: 0.030 seconds
+UNSAT L=37 N=22 vars=741 clauses=10569 time=0.01 stats={'restarts': 78, 'conflicts': 1212, 'decisions': 1683, 'propagations': 164387}
+DRAT L=37 N=22 proof_bytes=54742 result=[s VERIFIED] verification time: 0.035 seconds
+UNSAT L=38 N=22 vars=780 clauses=11386 time=0.02 stats={'restarts': 31, 'conflicts': 1078, 'decisions': 1350, 'propagations': 146524}
+DRAT L=38 N=22 proof_bytes=67808 result=[s VERIFIED] verification time: 0.034 seconds
+UNSAT L=39 N=22 vars=820 clauses=12244 time=0.02 stats={'restarts': 59, 'conflicts': 1480, 'decisions': 1963, 'propagations': 201808}
+DRAT L=39 N=22 proof_bytes=61220 result=[s VERIFIED] verification time: 0.042 seconds
+UNSAT L=40 N=22 vars=861 clauses=13144 time=0.02 stats={'restarts': 82, 'conflicts': 1284, 'decisions': 1650, 'propagations': 186919}
+DRAT L=40 N=22 proof_bytes=77549 result=[s VERIFIED] verification time: 0.039 seconds
+UNSAT L=41 N=22 vars=903 clauses=14087 time=0.03 stats={'restarts': 94, 'conflicts': 1941, 'decisions': 2504, 'propagations': 280125}
+DRAT L=41 N=22 proof_bytes=106812 result=[s VERIFIED] verification time: 0.055 seconds
+UNSAT L=42 N=22 vars=946 clauses=15074 time=0.03 stats={'restarts': 94, 'conflicts': 1622, 'decisions': 2188, 'propagations': 265673}
+DRAT L=42 N=22 proof_bytes=69954 result=[s VERIFIED] verification time: 0.044 seconds
+UNSAT L=43 N=22 vars=990 clauses=16106 time=0.04 stats={'restarts': 64, 'conflicts': 2512, 'decisions': 3073, 'propagations': 361513}
+DRAT L=43 N=22 proof_bytes=129082 result=[s VERIFIED] verification time: 0.071 seconds
+UNSAT L=44 N=22 vars=1035 clauses=17184 time=0.04 stats={'restarts': 48, 'conflicts': 2257, 'decisions': 2852, 'propagations': 366281}
+DRAT L=44 N=22 proof_bytes=138495 result=[s VERIFIED] verification time: 0.066 seconds
+UNSAT L=45 N=28 vars=1081 clauses=18315 time=0.05 stats={'restarts': 78, 'conflicts': 2772, 'decisions': 3695, 'propagations': 463277}
+DRAT L=45 N=28 proof_bytes=160437 result=[s VERIFIED] verification time: 0.072 seconds
+UNSAT L=46 N=28 vars=1128 clauses=19488 time=0.05 stats={'restarts': 78, 'conflicts': 2585, 'decisions': 3631, 'propagations': 445191}
+DRAT L=46 N=28 proof_bytes=162065 result=[s VERIFIED] verification time: 0.078 seconds
+UNSAT L=47 N=28 vars=1176 clauses=20710 time=0.06 stats={'restarts': 84, 'conflicts': 3290, 'decisions': 4259, 'propagations': 572833}
+DRAT L=47 N=28 proof_bytes=176687 result=[s VERIFIED] verification time: 0.087 seconds
+UNSAT L=48 N=28 vars=1225 clauses=21982 time=0.06 stats={'restarts': 106, 'conflicts': 3333, 'decisions': 4284, 'propagations': 600917}
+DRAT L=48 N=28 proof_bytes=196798 result=[s VERIFIED] verification time: 0.091 seconds
+UNSAT L=49 N=28 vars=1275 clauses=23305 time=0.09 stats={'restarts': 126, 'conflicts': 4766, 'decisions': 6114, 'propagations': 869491}
+DRAT L=49 N=28 proof_bytes=306627 result=[s VERIFIED] verification time: 0.128 seconds
+UNSAT L=50 N=28 vars=1326 clauses=24680 time=0.07 stats={'restarts': 97, 'conflicts': 4062, 'decisions': 5128, 'propagations': 739142}
+DRAT L=50 N=28 proof_bytes=221752 result=[s VERIFIED] verification time: 0.110 seconds
+UNSAT L=51 N=28 vars=1378 clauses=26108 time=0.14 stats={'restarts': 219, 'conflicts': 5871, 'decisions': 7965, 'propagations': 2121208}
+DRAT L=51 N=28 proof_bytes=403855 result=[s VERIFIED] verification time: 0.157 seconds
+UNSAT L=52 N=28 vars=1431 clauses=27590 time=0.14 stats={'restarts': 250, 'conflicts': 6196, 'decisions': 8216, 'propagations': 2135890}
+DRAT L=52 N=28 proof_bytes=379528 result=[s VERIFIED] verification time: 0.175 seconds
+UNSAT L=53 N=28 vars=1485 clauses=29127 time=0.17 stats={'restarts': 350, 'conflicts': 7675, 'decisions': 9872, 'propagations': 2422979}
+DRAT L=53 N=28 proof_bytes=445526 result=[s VERIFIED] verification time: 0.217 seconds
+UNSAT L=54 N=28 vars=1540 clauses=30720 time=0.16 stats={'restarts': 224, 'conflicts': 7325, 'decisions': 9755, 'propagations': 2419894}
+DRAT L=54 N=28 proof_bytes=481462 result=[s VERIFIED] verification time: 0.201 seconds
+UNSAT L=55 N=36 vars=1596 clauses=32378 time=0.23 stats={'restarts': 354, 'conflicts': 8895, 'decisions': 12215, 'propagations': 3921541}
+DRAT L=55 N=36 proof_bytes=806085 result=[s VERIFIED] verification time: 0.258 seconds
+UNSAT L=56 N=36 vars=1653 clauses=34086 time=0.23 stats={'restarts': 249, 'conflicts': 8916, 'decisions': 11972, 'propagations': 3854393}
+DRAT L=56 N=36 proof_bytes=796129 result=[s VERIFIED] verification time: 0.267 seconds
+UNSAT L=57 N=36 vars=1711 clauses=35853 time=0.30 stats={'restarts': 398, 'conflicts': 11358, 'decisions': 16073, 'propagations': 4297280}
+DRAT L=57 N=36 proof_bytes=1003592 result=[s VERIFIED] verification time: 0.337 seconds
+UNSAT L=58 N=36 vars=1770 clauses=37680 time=0.28 stats={'restarts': 353, 'conflicts': 10440, 'decisions': 14374, 'propagations': 4137676}
+DRAT L=58 N=36 proof_bytes=960939 result=[s VERIFIED] verification time: 0.310 seconds
+UNSAT L=59 N=36 vars=1830 clauses=39568 time=0.35 stats={'restarts': 345, 'conflicts': 12702, 'decisions': 16697, 'propagations': 4451968}
+DRAT L=59 N=36 proof_bytes=1084769 result=[s VERIFIED] verification time: 0.417 seconds
+UNSAT L=60 N=36 vars=1891 clauses=41518 time=0.31 stats={'restarts': 263, 'conflicts': 11770, 'decisions': 15398, 'propagations': 4367049}
+DRAT L=60 N=36 proof_bytes=926641 result=[s VERIFIED] verification time: 0.363 seconds
+UNSAT L=61 N=36 vars=1953 clauses=43531 time=0.46 stats={'restarts': 291, 'conflicts': 15004, 'decisions': 19410, 'propagations': 5703288}
+DRAT L=61 N=36 proof_bytes=1255845 result=[s VERIFIED] verification time: 0.523 seconds
+UNSAT L=62 N=36 vars=2016 clauses=45608 time=0.37 stats={'restarts': 282, 'conflicts': 14351, 'decisions': 18560, 'propagations': 4827516}
+DRAT L=62 N=36 proof_bytes=1307503 result=[s VERIFIED] verification time: 0.460 seconds
+UNSAT L=63 N=36 vars=2080 clauses=47750 time=0.52 stats={'restarts': 474, 'conflicts': 18454, 'decisions': 24754, 'propagations': 6534622}
+DRAT L=63 N=36 proof_bytes=1605537 result=[s VERIFIED] verification time: 0.624 seconds
+UNSAT L=64 N=36 vars=2145 clauses=49958 time=0.54 stats={'restarts': 511, 'conflicts': 18244, 'decisions': 24550, 'propagations': 6540338}
+DRAT L=64 N=36 proof_bytes=1609299 result=[s VERIFIED] verification time: 0.628 seconds
+UNSAT L=65 N=36 vars=2211 clauses=52233 time=0.75 stats={'restarts': 972, 'conflicts': 27383, 'decisions': 35661, 'propagations': 7611668}
+DRAT L=65 N=36 proof_bytes=2439948 result=[s VERIFIED] verification time: 0.933 seconds
+UNSAT L=66 N=36 vars=2278 clauses=54576 time=0.61 stats={'restarts': 385, 'conflicts': 20917, 'decisions': 26906, 'propagations': 6933477}
+DRAT L=66 N=36 proof_bytes=2038213 result=[s VERIFIED] verification time: 0.711 seconds
+UNSAT L=67 N=36 vars=2346 clauses=56988 time=1.02 stats={'restarts': 988, 'conflicts': 34325, 'decisions': 46524, 'propagations': 11255762}
+DRAT L=67 N=36 proof_bytes=2927425 result=[s VERIFIED] verification time: 1.185 seconds
+UNSAT L=68 N=36 vars=2415 clauses=59470 time=1.00 stats={'restarts': 1145, 'conflicts': 32580, 'decisions': 43735, 'propagations': 11045800}
+DRAT L=68 N=36 proof_bytes=2914320 result=[s VERIFIED] verification time: 1.158 seconds
+UNSAT L=69 N=36 vars=2485 clauses=62023 time=1.23 stats={'restarts': 1405, 'conflicts': 40200, 'decisions': 54870, 'propagations': 12448411}
+DRAT L=69 N=36 proof_bytes=3257955 result=[s VERIFIED] verification time: 1.507 seconds
+UNSAT L=70 N=36 vars=2556 clauses=64648 time=1.16 stats={'restarts': 1285, 'conflicts': 37918, 'decisions': 50430, 'propagations': 11881515}
+DRAT L=70 N=36 proof_bytes=3070411 result=[s VERIFIED] verification time: 1.426 seconds
+UNSAT L=71 N=36 vars=2628 clauses=67346 time=1.48 stats={'restarts': 1306, 'conflicts': 49111, 'decisions': 65533, 'propagations': 13944719}
+DRAT L=71 N=36 proof_bytes=3971952 result=[s VERIFIED] verification time: 1.924 seconds
+UNSAT L=72 N=36 vars=2701 clauses=70118 time=1.37 stats={'restarts': 1209, 'conflicts': 44829, 'decisions': 59975, 'propagations': 13327231}
+DRAT L=72 N=36 proof_bytes=3481597 result=[s VERIFIED] verification time: 1.706 seconds
+UNSAT L=73 N=38 vars=2775 clauses=72967 time=1.71 stats={'restarts': 1266, 'conflicts': 55233, 'decisions': 72936, 'propagations': 16332484}
+DRAT L=73 N=38 proof_bytes=4192617 result=[s VERIFIED] verification time: 2.240 seconds
+UNSAT L=74 N=38 vars=2850 clauses=75890 time=1.72 stats={'restarts': 1305, 'conflicts': 55058, 'decisions': 73938, 'propagations': 16483308}
+DRAT L=74 N=38 proof_bytes=4297310 result=[s VERIFIED] verification time: 2.198 seconds
+UNSAT L=75 N=38 vars=2926 clauses=78890 time=2.40 stats={'restarts': 2037, 'conflicts': 74881, 'decisions': 100414, 'propagations': 20626642}
+DRAT L=75 N=38 proof_bytes=6058313 result=[s VERIFIED] verification time: 3.123 seconds
+UNSAT L=76 N=38 vars=3003 clauses=81968 time=2.11 stats={'restarts': 993, 'conflicts': 62737, 'decisions': 78586, 'propagations': 18896861}
+DRAT L=76 N=38 proof_bytes=5040772 result=[s VERIFIED] verification time: 2.713 seconds
+UNSAT L=77 N=38 vars=3081 clauses=85125 time=2.88 stats={'restarts': 2532, 'conflicts': 89267, 'decisions': 118006, 'propagations': 24485067}
+DRAT L=77 N=38 proof_bytes=7103094 result=[s VERIFIED] verification time: 3.753 seconds
+UNSAT L=78 N=38 vars=3160 clauses=88362 time=2.69 stats={'restarts': 1208, 'conflicts': 78667, 'decisions': 99104, 'propagations': 23042192}
+DRAT L=78 N=38 proof_bytes=6847042 result=[s VERIFIED] verification time: 3.488 seconds
+UNSAT L=79 N=38 vars=3240 clauses=91680 time=3.85 stats={'restarts': 3327, 'conflicts': 123341, 'decisions': 163525, 'propagations': 32720879}
+DRAT L=79 N=38 proof_bytes=8484169 result=[s VERIFIED] verification time: 5.304 seconds
+UNSAT L=80 N=38 vars=3321 clauses=95080 time=3.68 stats={'restarts': 3230, 'conflicts': 113506, 'decisions': 147839, 'propagations': 31354711}
+DRAT L=80 N=38 proof_bytes=8782680 result=[s VERIFIED] verification time: 4.940 seconds
+UNSAT L=81 N=38 vars=3403 clauses=98563 time=5.33 stats={'restarts': 4413, 'conflicts': 159511, 'decisions': 211414, 'propagations': 40892165}
+DRAT L=81 N=38 proof_bytes=11060671 result=[s VERIFIED] verification time: 7.184 seconds
+UNSAT L=82 N=38 vars=3486 clauses=102130 time=4.64 stats={'restarts': 4031, 'conflicts': 144698, 'decisions': 192480, 'propagations': 37907990}
+DRAT L=82 N=38 proof_bytes=9753370 result=[s VERIFIED] verification time: 6.326 seconds
+UNSAT L=83 N=38 vars=3570 clauses=105782 time=6.60 stats={'restarts': 4506, 'conflicts': 189463, 'decisions': 248795, 'propagations': 48214739}
+DRAT L=83 N=38 proof_bytes=14362242 result=[s VERIFIED] verification time: 9.567 seconds
+UNSAT L=84 N=38 vars=3655 clauses=109520 time=6.23 stats={'restarts': 4535, 'conflicts': 170890, 'decisions': 227050, 'propagations': 44461724}
+DRAT L=84 N=38 proof_bytes=12278833 result=[s VERIFIED] verification time: 8.748 seconds
+FIN

@@ -1,0 +1,13 @@
+UNSAT L=44 N=22 vars=1035 clauses=17184 time=0.04 stats={'restarts': 48, 'conflicts': 2257, 'decisions': 2852, 'propagations': 366281}
+prueba DRAT binaria guardada en cnf/p44_22.drat (138495 bytes)
+drat-trim L=44 N=22:  c verification time: 0.057 seconds
+UNSAT L=54 N=28 vars=1540 clauses=30720 time=0.15 stats={'restarts': 224, 'conflicts': 7325, 'decisions': 9755, 'propagations': 2419894}
+prueba DRAT binaria guardada en cnf/p54_28.drat (481462 bytes)
+drat-trim L=54 N=28:  c verification time: 0.191 seconds
+UNSAT L=72 N=36 vars=2701 clauses=70118 time=1.20 stats={'restarts': 1209, 'conflicts': 44829, 'decisions': 59975, 'propagations': 13327231}
+prueba DRAT binaria guardada en cnf/p72_36.drat (3481597 bytes)
+drat-trim L=72 N=36:  c verification time: 1.518 seconds
+UNSAT L=84 N=38 vars=3655 clauses=109520 time=5.02 stats={'restarts': 4535, 'conflicts': 170890, 'decisions': 227050, 'propagations': 44461724}
+prueba DRAT binaria guardada en cnf/p84_38.drat (12278833 bytes)
+drat-trim L=84 N=38:  c verification time: 7.102 seconds
+FIN

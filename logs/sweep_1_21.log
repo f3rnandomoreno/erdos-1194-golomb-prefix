@@ -1,0 +1,76 @@
+SAT L=1 N=1 nodes=1 marks: 0 1 t=0s
+RESULT N=1 L_N=1
+UNSAT L=1 N=2 nodes=1 t=0s
+UNSAT L=2 N=2 nodes=1 t=0s
+SAT L=3 N=2 nodes=2 marks: 0 1 3 t=0s
+RESULT N=2 L_N=3
+SAT L=3 N=3 nodes=2 marks: 0 1 3 t=0s
+RESULT N=3 L_N=3
+UNSAT L=3 N=4 nodes=1 t=0s
+UNSAT L=4 N=4 nodes=2 t=0s
+UNSAT L=5 N=4 nodes=2 t=0s
+SAT L=6 N=4 nodes=3 marks: 0 1 4 6 t=0s
+RESULT N=4 L_N=6
+SAT L=6 N=5 nodes=3 marks: 0 1 4 6 t=0s
+RESULT N=5 L_N=6
+SAT L=6 N=6 nodes=3 marks: 0 1 4 6 t=0s
+RESULT N=6 L_N=6
+UNSAT L=6 N=7 nodes=1 t=0s
+UNSAT L=7 N=7 nodes=5 t=0s
+UNSAT L=8 N=7 nodes=5 t=0s
+UNSAT L=9 N=7 nodes=6 t=0s
+UNSAT L=10 N=7 nodes=6 t=0s
+SAT L=11 N=7 nodes=7 marks: 0 3 4 9 11 t=0s
+RESULT N=7 L_N=11
+SAT L=11 N=8 nodes=7 marks: 0 3 4 9 11 t=0s
+RESULT N=8 L_N=11
+SAT L=11 N=9 nodes=7 marks: 0 3 4 9 11 t=0s
+RESULT N=9 L_N=11
+UNSAT L=11 N=10 nodes=7 t=0s
+UNSAT L=12 N=10 nodes=10 t=0s
+UNSAT L=13 N=10 nodes=12 t=0s
+UNSAT L=14 N=10 nodes=16 t=0s
+UNSAT L=15 N=10 nodes=26 t=0s
+UNSAT L=16 N=10 nodes=25 t=0s
+SAT L=17 N=10 nodes=10 marks: 0 1 4 10 12 17 t=0s
+RESULT N=10 L_N=17
+SAT L=17 N=11 nodes=10 marks: 0 1 4 10 12 17 t=0s
+RESULT N=11 L_N=17
+SAT L=17 N=12 nodes=10 marks: 0 1 4 10 12 17 t=0s
+RESULT N=12 L_N=17
+SAT L=17 N=13 nodes=10 marks: 0 1 4 10 12 17 t=0s
+RESULT N=13 L_N=17
+UNSAT L=17 N=14 nodes=27 t=0s
+UNSAT L=18 N=14 nodes=32 t=0s
+UNSAT L=19 N=14 nodes=41 t=0s
+UNSAT L=20 N=14 nodes=47 t=0s
+UNSAT L=21 N=14 nodes=67 t=0s
+UNSAT L=22 N=14 nodes=67 t=0s
+UNSAT L=23 N=14 nodes=102 t=0s
+UNSAT L=24 N=14 nodes=102 t=0s
+UNSAT L=25 N=14 nodes=152 t=0s
+SAT L=26 N=14 nodes=24 marks: 0 1 7 9 12 22 26 t=0s
+RESULT N=14 L_N=26
+SAT L=26 N=15 nodes=24 marks: 0 1 7 9 12 22 26 t=0s
+RESULT N=15 L_N=26
+UNSAT L=26 N=16 nodes=144 t=0s
+UNSAT L=27 N=16 nodes=196 t=0s
+UNSAT L=28 N=16 nodes=204 t=0s
+UNSAT L=29 N=16 nodes=285 t=0s
+UNSAT L=30 N=16 nodes=291 t=0s
+SAT L=31 N=16 nodes=198 marks: 0 5 6 8 15 19 31 t=0s
+RESULT N=16 L_N=31
+SAT L=31 N=17 nodes=302 marks: 0 10 11 14 16 23 31 t=0s
+RESULT N=17 L_N=31
+SAT L=31 N=18 nodes=363 marks: 0 13 14 16 21 25 31 t=0s
+RESULT N=18 L_N=31
+UNSAT L=31 N=19 nodes=384 t=0s
+UNSAT L=32 N=19 nodes=396 t=0s
+UNSAT L=33 N=19 nodes=519 t=0s
+UNSAT L=34 N=19 nodes=535 t=0s
+SAT L=35 N=19 nodes=316 marks: 0 4 5 17 19 25 28 35 t=0s
+RESULT N=19 L_N=35
+SAT L=35 N=20 nodes=315 marks: 0 4 5 17 19 25 28 35 t=0s
+RESULT N=20 L_N=35
+SAT L=35 N=21 nodes=309 marks: 0 4 5 17 19 25 28 35 t=0s
+RESULT N=21 L_N=35

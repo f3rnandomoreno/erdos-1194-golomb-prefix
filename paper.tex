@@ -1,0 +1,75 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}\newtheorem{remark}[theorem]{Remark}
+\emergencystretch=2em
+\title{Erd\H{o}s Problem 1194: shortest Golomb rulers that measure $1,2,\dots,N$, for $N\le60$}
+\author{Fernando Moreno Ruiz\thanks{The search programs, the checks and the text were produced by AI agents (Claude, Anthropic); see Section~\ref{sec:how}. Not checked by hand by a human mathematician.}}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+
+\section{The quantity}
+A \emph{perfect difference set} is a set $A$ of positive integers such that every nonzero integer is $a-b$ for exactly one pair $a,b\in A$. For $n\ge1$ let $a_n$ be the larger element of that pair. Erd\H{o}s Problem 1194 asks how fast $a_n$ must grow \cite{FC}. The working report of Erd\H{o}s Problem a Day on this problem \cite{report} introduces, for each $N$, the least possible value of $\max_{d\le N}a_d$ over perfect difference sets with least element $1$, and shows (its Section~3) that this value is $L_N+1$, where
+\[
+L_N=\min\{\max B-\min B:\ B\subset\mathbb Z \text{ a Golomb ruler with } \{1,\dots,N\}\subseteq B-B\}.
+\]
+A Golomb ruler is a finite set whose positive differences are all distinct. The report computes $L_N$ exactly for $N\le21$. A public repository by memoatwit \cite{memo} computes the same quantity, in the form $M^*(N)=L_N+1$, for $N\in\{20,25,30,35,40,45\}$ and shows $L_{50}\ge91$; by monotonicity this determines $L_{25}$, $L_{30},\dots,L_{35}$ and $L_{40},\dots,L_{45}$. We extend the table to every $N\le60$. The values for $N=22$--$24$, $26$--$29$, $36$--$39$ and $46$--$60$ are new; the others agree with \cite{memo}.
+
+\begin{theorem}\label{thm}
+For $22\le N\le60$ the values of $L_N$ are those of Table~\ref{tab}.
+\end{theorem}
+
+\begin{table}[h]\centering\small
+\begin{tabular}{rrrl}\toprule
+$N$ & $L_N$ & marks & a ruler of length $L_N$ measuring $1,\dots,N$\\\midrule
+22--27 & 45 & 9 & $0,3,9,16,20,21,35,43,45$\\
+28--35 & 55 & 10 & $0,1,6,10,23,26,34,41,53,55$\\
+36--37 & 73 & 10 & $0,16,17,28,36,42,46,49,51,73$\\
+38--47 & 85 & 12 & $0,9,10,17,30,42,45,56,61,79,83,85$\\
+48--55 & 127 & 14 & $0,5,28,38,41,49,50,68,75,92,107,121,123,127$\\
+56--60 & 133 & 13 & $0,35,36,44,54,59,66,87,91,93,104,107,133$\\
+\bottomrule\end{tabular}
+\caption{$L_N$ for $22\le N\le60$. Each ruler measures every integer from $1$ to the last $N$ of its row. The file \texttt{witnesses.txt} gives a ruler for each $N\le60$.}\label{tab}
+\end{table}
+
+For $N\le21$ our programs reproduce the published values
+\[L_1,\dots,L_{21}=1,3,3,6,6,6,11,11,11,17,17,17,17,26,26,31,31,31,35,35,35.\] The theorem settles only this finite table; it does not decide the growth of $a_n$.
+
+\begin{remark}
+Several values are lengths of optimal Golomb rulers (OEIS A003022 \cite{A003022}: $55$, $85$ and $127$ for $10$, $12$ and $14$ marks), and the rulers in the table for $N=28$--$35$, $38$--$47$ and $48$--$55$ have $10$, $12$ and $14$ marks, so they are optimal Golomb rulers. Between them the value jumps: $L_{47}=85$ but $L_{48}=127$. Counting alone gives much less: a ruler measuring $1,\dots,48$ needs at least $11$ marks, hence length at least $72$.
+\end{remark}
+
+\section{Method}
+For integers $\ell\ge1$ and $N\ge1$ let $P(\ell,N)$ say that some Golomb ruler $B$ with $\min B=0$ and $\max B=\ell$ measures $1,\dots,N$. Then $L_N$ is the least $\ell$ with $P(\ell,N)$, and $P(\ell,N)$ implies $P(\ell,N')$ for $N'\le N$; in particular $L_N$ is non-decreasing. So it suffices, for each $N$, to decide $P(\ell,N)$ for $\ell=L_{N-1},L_{N-1}+1,\dots$ until the first true instance; all smaller $\ell$ are already excluded at $N-1$.
+
+Two exact solvers, written separately with different branching rules, decide $P(\ell,N)$.
+\begin{itemize}
+\item \texttt{pairs.cpp} branches on the least $d\le N$ not yet measured: some pair $\{x,x+d\}$ must lie in $B$, and it tries every such pair compatible with the current marks. It prunes a node when some unmeasured $d'\le N$ cannot be realised by a pair containing at least one admissible new mark (a position whose differences to the current marks are new and distinct).
+\item \texttt{independent/gcover3.cpp}, written by another agent without seeing \texttt{pairs.cpp}, places the marks from left to right, with $0$ and $\ell$ fixed, and prunes in the same coverability sense and also by counting the new differences that the remaining marks can create.
+\end{itemize}
+Each pruning rule is a necessary condition for completing the current marks to a solution, so no solution is lost. Both solvers use the reflection $B\mapsto\ell-B$, which preserves the problem: they keep only rulers in which the unique pair measuring $1$ has its smaller element at most $\lfloor(\ell-1)/2\rfloor$. Every positive answer comes with a ruler, which is checked separately.
+
+\section{Checks}
+\begin{itemize}
+\item \texttt{check\_witnesses.py} (Python standard library) checks, for every $N\le60$, that the ruler in \texttt{witnesses.txt} is Golomb, has length $L_N$ and measures $1,\dots,N$.
+\item Both solvers give the same value of $L_N$ for every $N\le60$, and both reproduce the published table for $N\le21$. Their full logs are in \texttt{logs/} and \texttt{independent/logs/}.
+\item For the lengths $35\le\ell\le84$ that establish $L_N$ for $22\le N\le47$, a third method confirms every negative answer: a SAT encoding of $P(\ell,N)$ taken directly from the definition (variables for marks and for pairs, at most one pair per difference, one pair for each $d\le N$), with no symmetry breaking, solved by CaDiCaL; each of the $50$ unsatisfiability proofs was checked by \texttt{drat-trim} (\texttt{s VERIFIED}).
+\item A brute force over all rulers, without pruning, agrees with the second solver on the largest $N$ measured by a ruler of each length $\ell\le56$, which independently confirms $L_N$ for $N\le35$.
+\item Controls: the second solver finds a valid ruler on $270$ random Golomb rulers planted as inputs, and its variants without the symmetry rule, without the counting rule, and with wider bit sets give the same values for $N\le47$.
+\end{itemize}
+The values $L_N$ for $48\le N\le60$ rest on the two solvers; the SAT check of $P(126,48)$ did not finish in $480$ seconds. A referee agent (Section~\ref{sec:how}) confirmed them with a third decider of its own, which branches on the unmeasured difference with fewest options. Without any symmetry rule, it shows that no Golomb ruler inside $[0,126]$ containing $0$ measures $1,\dots,48$, and none inside $[0,132]$ measures $1,\dots,56$; together with the rulers of lengths $127$ and $133$, these two cases alone settle $48\le N\le60$. Its brute force over all $606\,686\,779$ Golomb rulers of length at most $85$ (their numbers per length agree with OEIS A169942) gives $L_N$ for $N\le47$ and $L_{48}>85$.
+
+\section{How this was produced}\label{sec:how}
+All the work was done by AI agents (Claude Opus, Anthropic, in Claude Code). One agent found the first values with a simple search. A second agent wrote \texttt{gcover3.cpp}, the SAT check and the brute force without seeing the other programs. The coordinating agent wrote \texttt{pairs.cpp}, \texttt{check\_witnesses.py} and this text. A separate referee agent examined the note, the code and the logs from scratch, wrote its own decider and brute force, found no error, and pointed out the prior computation \cite{memo}, which this version cites. The human author chose to submit the work and did not check it by hand. Programs, logs and witnesses: \url{https://github.com/f3rnandomoreno/erdos-1194-golomb-prefix}.
+
+\begin{thebibliography}{9}\small
+\bibitem{report} Erd\H{o}s Problem a Day, working report on Problem 1194, \url{https://erdosproblemaday.com/report/1194}.
+\bibitem{FC} Google DeepMind, Formal Conjectures, \texttt{ErdosProblems/1194.lean}, \url{https://github.com/google-deepmind/formal-conjectures}.
+\bibitem{memo} memoatwit, \texttt{erdos\_1194}, \texttt{results/exact\_summary.md}, \url{https://github.com/memoatwit/erdos_1194} (2026).
+\bibitem{A003022} OEIS Foundation, A003022: Length of shortest (or optimal) Golomb ruler with $n$ marks, \url{https://oeis.org/A003022}.
+\end{thebibliography}
+\end{document}
